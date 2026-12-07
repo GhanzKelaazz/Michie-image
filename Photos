@@ -1,0 +1,44 @@
+
+{
+  "senang": [
+    "https://files.catbox.moe/URL_FOTO_1.jpg",
+    "https://files.catbox.moe/URL_FOTO_2.jpg"
+  ],
+  "sedih": [
+    "https://files.catbox.moe/URL_FOTO_3.jpg"
+  ],
+  "tidur": [
+    "https://files.catbox.moe/URL_FOTO_4.jpg",
+    "https://files.catbox.moe/URL_FOTO_5.jpg"
+  ],
+  "malu": [
+    "https://files.catbox.moe/URL_FOTO_6.jpg"
+  ],
+  "tertawa": [
+    "https://files.catbox.moe/URL_FOTO_7.jpg"
+  ],
+  "manja": [
+    "https://files.catbox.moe/URL_FOTO_8.jpg"
+  ],
+  "kangen": [
+    "https://files.catbox.moe/URL_FOTO_9.jpg"
+  ],
+  "marah": [
+    "https://files.catbox.moe/URL_FOTO_10.jpg"
+  ],
+  "terkejut": [
+    "https://files.catbox.moe/URL_FOTO_11.jpg"
+  ],
+  "bosan": [
+    "https://files.catbox.moe/URL_FOTO_12.jpg"
+  ],
+  "menggoda": [
+    "https://files.catbox.moe/URL_FOTO_13.jpg"
+  ],
+  "selfie": [
+    "https://files.catbox.moe/URL_FOTO_14.jpg"
+  ],
+  "love": [
+    "https://files.catbox.moe/URL_FOTO_15.jpg"
+  ]
+}
